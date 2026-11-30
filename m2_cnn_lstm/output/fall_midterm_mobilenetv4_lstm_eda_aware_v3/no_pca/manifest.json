@@ -1,0 +1,232 @@
+{
+  "backbone": "mobilenetv4_conv_small.e1200_r224_in1k",
+  "experiments": {
+    "E1_frozen": [
+      {
+        "path": "E1_frozen/best_checkpoint.pth",
+        "size_bytes": 13069945
+      },
+      {
+        "path": "E1_frozen/demo_FN.mp4",
+        "size_bytes": 80604
+      },
+      {
+        "path": "E1_frozen/demo_FP.mp4",
+        "size_bytes": 65026
+      },
+      {
+        "path": "E1_frozen/demo_TN.mp4",
+        "size_bytes": 92684
+      },
+      {
+        "path": "E1_frozen/demo_TP.mp4",
+        "size_bytes": 100829
+      },
+      {
+        "path": "E1_frozen/inference_benchmark.csv",
+        "size_bytes": 282
+      },
+      {
+        "path": "E1_frozen/inference_benchmark.png",
+        "size_bytes": 27146
+      },
+      {
+        "path": "E1_frozen/test_classification_report.txt",
+        "size_bytes": 326
+      },
+      {
+        "path": "E1_frozen/test_confusion_matrix.png",
+        "size_bytes": 26390
+      },
+      {
+        "path": "E1_frozen/test_examples_FN.png",
+        "size_bytes": 660868
+      },
+      {
+        "path": "E1_frozen/test_examples_FP.png",
+        "size_bytes": 738686
+      },
+      {
+        "path": "E1_frozen/test_examples_TN.png",
+        "size_bytes": 1004734
+      },
+      {
+        "path": "E1_frozen/test_examples_TP.png",
+        "size_bytes": 571901
+      },
+      {
+        "path": "E1_frozen/test_metrics.csv",
+        "size_bytes": 258
+      },
+      {
+        "path": "E1_frozen/test_predictions.csv",
+        "size_bytes": 25870
+      },
+      {
+        "path": "E1_frozen/test_probabilities.png",
+        "size_bytes": 40349
+      },
+      {
+        "path": "E1_frozen/test_roc_pr.png",
+        "size_bytes": 75145
+      },
+      {
+        "path": "E1_frozen/training_curves.png",
+        "size_bytes": 173080
+      },
+      {
+        "path": "E1_frozen/training_history.csv",
+        "size_bytes": 3644
+      },
+      {
+        "path": "E1_frozen/val_confusion_matrix.png",
+        "size_bytes": 24177
+      },
+      {
+        "path": "E1_frozen/val_metrics.csv",
+        "size_bytes": 255
+      },
+      {
+        "path": "E1_frozen/val_predictions.csv",
+        "size_bytes": 4736
+      },
+      {
+        "path": "E1_frozen/val_probabilities.png",
+        "size_bytes": 38285
+      },
+      {
+        "path": "E1_frozen/val_threshold_analysis.png",
+        "size_bytes": 57945
+      },
+      {
+        "path": "E1_frozen/val_threshold_grid.csv",
+        "size_bytes": 1035
+      }
+    ],
+    "E2_finetune": [
+      {
+        "path": "E2_finetune/best_checkpoint.pth",
+        "size_bytes": 13069945
+      },
+      {
+        "path": "E2_finetune/demo_FN.mp4",
+        "size_bytes": 80913
+      },
+      {
+        "path": "E2_finetune/demo_FP.mp4",
+        "size_bytes": 65181
+      },
+      {
+        "path": "E2_finetune/demo_TN.mp4",
+        "size_bytes": 91392
+      },
+      {
+        "path": "E2_finetune/demo_TP.mp4",
+        "size_bytes": 89071
+      },
+      {
+        "path": "E2_finetune/inference_benchmark.csv",
+        "size_bytes": 282
+      },
+      {
+        "path": "E2_finetune/inference_benchmark.png",
+        "size_bytes": 27612
+      },
+      {
+        "path": "E2_finetune/test_classification_report.txt",
+        "size_bytes": 326
+      },
+      {
+        "path": "E2_finetune/test_confusion_matrix.png",
+        "size_bytes": 26369
+      },
+      {
+        "path": "E2_finetune/test_examples_FN.png",
+        "size_bytes": 195873
+      },
+      {
+        "path": "E2_finetune/test_examples_FP.png",
+        "size_bytes": 738830
+      },
+      {
+        "path": "E2_finetune/test_examples_TN.png",
+        "size_bytes": 732093
+      },
+      {
+        "path": "E2_finetune/test_examples_TP.png",
+        "size_bytes": 505170
+      },
+      {
+        "path": "E2_finetune/test_metrics.csv",
+        "size_bytes": 260
+      },
+      {
+        "path": "E2_finetune/test_predictions.csv",
+        "size_bytes": 25850
+      },
+      {
+        "path": "E2_finetune/test_probabilities.png",
+        "size_bytes": 38762
+      },
+      {
+        "path": "E2_finetune/test_roc_pr.png",
+        "size_bytes": 76698
+      },
+      {
+        "path": "E2_finetune/training_curves.png",
+        "size_bytes": 179155
+      },
+      {
+        "path": "E2_finetune/training_history.csv",
+        "size_bytes": 3723
+      },
+      {
+        "path": "E2_finetune/val_confusion_matrix.png",
+        "size_bytes": 24642
+      },
+      {
+        "path": "E2_finetune/val_metrics.csv",
+        "size_bytes": 257
+      },
+      {
+        "path": "E2_finetune/val_predictions.csv",
+        "size_bytes": 4734
+      },
+      {
+        "path": "E2_finetune/val_probabilities.png",
+        "size_bytes": 38113
+      },
+      {
+        "path": "E2_finetune/val_threshold_analysis.png",
+        "size_bytes": 58022
+      },
+      {
+        "path": "E2_finetune/val_threshold_grid.csv",
+        "size_bytes": 1065
+      }
+    ]
+  },
+  "comparison_files": [
+    "compare_test_metrics.png",
+    "demo_sources_both.csv",
+    "test_results_both.csv",
+    "compare_test_deltas.csv",
+    "inference_benchmarks_both.csv",
+    "validation_results_both.csv",
+    "00_config.json",
+    "compare_test_confusion_matrices.png",
+    "01_eda_falltype_distribution.csv",
+    "compare_latency.png",
+    "01_resolved_index.csv",
+    "01_eda_video_labels.csv",
+    "01_dataset_distribution.png",
+    "01_augmentation_preview.png",
+    "01_eda_class_balance.png",
+    "01_sampler_class_probability.csv",
+    "01_train_augmentation_manifest.csv",
+    "compare_validation_metrics.png",
+    "summary.md",
+    "05_LOCKED_BOTH_EXPERIMENTS.json",
+    "01_eda_clip_distribution.csv"
+  ]
+}

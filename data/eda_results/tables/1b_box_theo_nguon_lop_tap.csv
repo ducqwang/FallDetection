@@ -1,0 +1,7 @@
+﻿source,cls,train,val,test
+le2i,fallen,0,0,650
+le2i,not_fallen,0,0,1143
+nhom05,fallen,1158,200,164
+nhom05,not_fallen,4391,720,638
+urfd,fallen,0,0,43
+urfd,not_fallen,0,0,530

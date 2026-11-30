@@ -1,0 +1,7 @@
+﻿source,label,train,val,test
+le2i,Fall,0,0,38
+le2i,noFall,0,0,21
+nhom05,Fall,89,15,15
+nhom05,noFall,55,12,11
+urfd,Fall,0,0,12
+urfd,noFall,0,0,29

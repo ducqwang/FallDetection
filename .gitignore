@@ -1,35 +1,24 @@
-# Data & media (KHÔNG commit dữ liệu/video người thật)
-data/
-# 'data/' ở trên khớp mọi thư mục tên data, nên phải mở lại mã nguồn src/data/
-!src/data/
-datasets/
-*.mp4
-*.avi
-*.mov
-*.png
-*.jpg
-!docs/**/*.png
-# Hình báo cáo (EDA, minh họa augmentation) được commit
-!reports/figures/*.png
-
-# Model weights & outputs
+# File nặng: có trong thư mục nộp bài và output Kaggle, không đưa lên git
 *.pt
 *.pth
 *.onnx
-*.parquet
-runs/
-outputs/
-checkpoints/
-logs/
-splits/*.json
+*.npy
+*.mp4
+*.avi
+*.mov
+*.zip
 
-# Python
+# Ngoại lệ: trọng số cuối cùng của 2 mô hình (đều < 100 MB) để người xem tải về dùng ngay
+!m1_yolo11/output/runs/yolo11s_fall/weights/best.pt
+!m2_cnn_lstm/output/*/no_pca/E1_frozen/best_checkpoint.pth
+!m2_cnn_lstm/output/*/no_pca/E2_finetune/best_checkpoint.pth
+
+# Python / Jupyter
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
 .venv/
 venv/
-env/
 
 # OS / IDE
 .DS_Store

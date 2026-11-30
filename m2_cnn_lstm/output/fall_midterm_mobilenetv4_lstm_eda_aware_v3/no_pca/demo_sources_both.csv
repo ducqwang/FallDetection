@@ -1,0 +1,9 @@
+experiment,case,video,ground_truth,pred,p_fall,path
+E1_frozen,TP,Fall_0011.mp4,1,1,0.6839572191238403,/kaggle/working/fall_midterm_mobilenetv4_lstm_eda_aware_v3/no_pca/E1_frozen/demo_TP.mp4
+E1_frozen,TN,le2i_home02_041.mp4,0,0,0.24304825067520142,/kaggle/working/fall_midterm_mobilenetv4_lstm_eda_aware_v3/no_pca/E1_frozen/demo_TN.mp4
+E1_frozen,FP,le2i_coffee_room02_061.mp4,0,1,0.9617573022842407,/kaggle/working/fall_midterm_mobilenetv4_lstm_eda_aware_v3/no_pca/E1_frozen/demo_FP.mp4
+E1_frozen,FN,Fall_0002.mp4,1,0,0.15420027077198029,/kaggle/working/fall_midterm_mobilenetv4_lstm_eda_aware_v3/no_pca/E1_frozen/demo_FN.mp4
+E2_finetune,TP,Fall_0010.mp4,1,1,0.7677379846572876,/kaggle/working/fall_midterm_mobilenetv4_lstm_eda_aware_v3/no_pca/E2_finetune/demo_TP.mp4
+E2_finetune,TN,le2i_home02_052.mp4,0,0,0.4931384325027466,/kaggle/working/fall_midterm_mobilenetv4_lstm_eda_aware_v3/no_pca/E2_finetune/demo_TN.mp4
+E2_finetune,FP,le2i_coffee_room02_061.mp4,0,1,0.8180243372917175,/kaggle/working/fall_midterm_mobilenetv4_lstm_eda_aware_v3/no_pca/E2_finetune/demo_FP.mp4
+E2_finetune,FN,Fall_0002.mp4,1,0,0.16406892240047455,/kaggle/working/fall_midterm_mobilenetv4_lstm_eda_aware_v3/no_pca/E2_finetune/demo_FN.mp4

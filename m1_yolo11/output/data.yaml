@@ -1,0 +1,8 @@
+path: /kaggle/input/notebooks/minhquang2701/more-pack-data/Nhom05_ready/yolo
+train: images/train
+val: images/val
+test: images/test
+nc: 2
+names:
+- fallen
+- not_fallen

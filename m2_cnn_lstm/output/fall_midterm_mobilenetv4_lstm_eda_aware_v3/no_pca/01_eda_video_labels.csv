@@ -1,0 +1,4 @@
+split,0,1
+test,61,65
+train,55,89
+val,12,15

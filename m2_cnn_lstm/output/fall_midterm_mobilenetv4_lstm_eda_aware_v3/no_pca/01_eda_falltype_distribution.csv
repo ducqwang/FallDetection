@@ -1,0 +1,10 @@
+split,fall_type,n_clips
+test,kneel,2
+test,lie,12
+test,sit,1
+train,kneel,75
+train,lie,174
+train,sit,18
+val,kneel,3
+val,lie,11
+val,sit,1

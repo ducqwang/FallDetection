@@ -1,0 +1,7 @@
+train: images/train
+val: images/val
+test: /kaggle/working/test_urfd.txt
+nc: 2
+names:
+- fallen
+- not_fallen

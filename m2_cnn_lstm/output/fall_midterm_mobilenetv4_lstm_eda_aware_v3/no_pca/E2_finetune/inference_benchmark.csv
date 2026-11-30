@@ -1,0 +1,2 @@
+experiment,device,n_repeats,mean_ms,p50_ms,p95_ms,std_ms,includes,excludes
+E2_finetune,cuda,30,34.03048863333803,33.0586755000013,38.63199400000212,2.3070787195269706,"NPY read, preprocessing, transfer, CNN+LSTM, sigmoid","camera capture/decode, frame accumulation, alarm delivery"

@@ -1,0 +1,14 @@
+{
+  "E1_frozen": {
+    "checkpoint": "/kaggle/working/fall_midterm_mobilenetv4_lstm_eda_aware_v3/no_pca/E1_frozen/best_checkpoint.pth",
+    "threshold": 0.6,
+    "threshold_source": "validation",
+    "best_epoch": 6
+  },
+  "E2_finetune": {
+    "checkpoint": "/kaggle/working/fall_midterm_mobilenetv4_lstm_eda_aware_v3/no_pca/E2_finetune/best_checkpoint.pth",
+    "threshold": 0.5,
+    "threshold_source": "validation",
+    "best_epoch": 6
+  }
+}

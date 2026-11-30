@@ -1,0 +1,199 @@
+name,label,split,duration_s,n_persons,fall_start_s,on_ground_s,get_up_s,fall_type,fallen_person,note,labeler,review
+Fall_0001.mp4,Fall,train,8.33,1,3.4,4.2,5.6,kneel,,"Khuỵu gối, tay và gối chạm sàn trước, thân hạ thấp nhất ~4.4s",Quang,done
+Fall_0002.mp4,Fall,test,11.47,1,4.4,5.0,6.6,lie,,,Quang,done
+Fall_0003.mp4,Fall,val,11.5,1,5.0,5.6,6.6,lie,,,Quang,done
+Fall_0004.mp4,Fall,train,5.2,1,2.6,2.8,4.0,kneel,,Bé gái chạy rồi chúi ngã chống tay và gối xuống sàn,Quang,done
+Fall_0005.mp4,Fall,train,5.47,1,1.0,1.2,2.8,sit,,Bé gái đi rồi khuỵu ngồi bệt sát tường; camera cầm tay di chuyển,Quang,done
+Fall_0006.mp4,Fall,val,5.97,1,2.4,2.6,3.8,sit,,"Bé gái khuỵu ngồi bệt xuống sàn, trông giống chủ động ngồi xuống; camera cầm tay di chuyển",Quang,done
+Fall_0007.mp4,Fall,train,7.0,2,3.4,4.0,6.8,lie,"áo đỏ đen, quần xám",Video hết ngay sau khi bắt đầu chống dậy,Quang,done
+Fall_0008.mp4,Fall,train,7.6,2,4.8,5.3,,lie,"áo đen đỏ, quần xám",,Quang,done
+Fall_0009.mp4,Fall,val,6.23,1,3.2,3.6,5.8,lie,,,Quang,done
+Fall_0010.mp4,Fall,test,6.9,1,4.8,5.3,,lie,,,Quang,done
+Fall_0011.mp4,Fall,test,5.77,1,3.2,3.6,5.0,lie,,"Chống tay lên tư thế plank từ ~5.0s, video hết trước khi đứng hẳn",Quang,done
+Fall_0012.mp4,Fall,train,6.23,1,2.6,3.0,5.2,kneel,,,Quang,done
+Fall_0013.mp4,Fall,train,5.7,1,1.4,2.0,3.8,lie,,,Quang,done
+Fall_0014.mp4,Fall,train,6.13,1,2.6,3.0,3.4,kneel,,"Khuỵu gối, tay chống sàn rồi đứng dậy ngay",Quang,done
+Fall_0015.mp4,Fall,train,7.37,1,4.8,5.3,6.6,sit,,Ngã ngồi trên cầu thang,Quang,done
+Fall_0016.mp4,Fall,train,5.4,1,1.8,2.6,3.6,sit,,"Trượt chân, vịn tay vịn rồi ngồi bệt trên bậc cầu thang",Quang,done
+Fall_0017.mp4,Fall,test,6.2,1,2.8,3.2,4.4,kneel,,"Vấp trên cầu thang, chống tay và gối lên bậc",Quang,done
+Fall_0018.mp4,Fall,test,6.17,1,2.8,3.2,4.6,kneel,,"Vấp trên cầu thang, chống tay và gối lên bậc",Quang,done
+Fall_0019.mp4,Fall,train,6.2,1,3.6,3.8,4.8,kneel,,"Vấp trên cầu thang, chống tay lên bậc, không rõ thân có chạm bậc",Quang,done
+Fall_0020.mp4,Fall,test,8.17,2,6.0,6.4,7.0,lie,"áo đen, đeo balo, quần jean",Ngã nằm trên cầu thang,Quang,done
+Fall_0021.mp4,Fall,train,5.6,2,3.9,4.3,,lie,"áo đen, đeo balo, quần jean","Ngón tay che camera 4.0–4.2s đúng lúc ngã, mốc ước lượng",Quang,done
+Fall_0022.mp4,Fall,test,4.57,2,3.4,3.8,,lie,"áo đen, đeo balo, quần jean",Ngã nằm trên cầu thang,Quang,done
+Fall_0023.mp4,Fall,test,5.83,2,3.8,4.2,4.8,lie,"áo đen, đeo balo, quần jean",Ngã trên cầu thang,Quang,done
+Fall_0024.mp4,Fall,val,5.9,2,3.2,3.6,4.6,lie,"áo đen, đeo balo, quần jean",Ngã nghiêng trên cầu thang,Quang,done
+Fall_0025.mp4,Fall,train,5.87,2,2.8,3.6,4.6,kneel,"áo xanh đen, quần trắng (người trên cầu thang)","Vấp lên cầu thang, chống tay và gối lên bậc",Quang,done
+Fall_0026.mp4,Fall,train,5.6,2,2.4,2.8,4.4,kneel,"áo xanh đen, quần trắng (người trên cầu thang)","Vấp lên cầu thang, chống tay và gối lên bậc",Quang,done
+Fall_0027.mp4,Fall,train,6.0,3,2.8,3.2,4.6,lie,"áo xanh đen, quần trắng (người trên cầu thang)",Vấp ngã nằm sấp trên cầu thang,Quang,done
+Fall_0028.mp4,Fall,train,9.23,1,2.0,2.8,6.0,lie,,Trùng nội dung với Fall_0047.mp4,Quang,done
+Fall_0029.mp4,Fall,train,08.07,2,2.6,3.0,6.4,sit,"áo xanh đen, quần đùi trắng (giữa phòng)",Trùng nội dung với Fall_0048.mp4; Ngồi bệt rồi ngả lưng xuống sàn,Quang,done
+Fall_0030.mp4,Fall,train,11.43,2,6.2,6.8,9.2,lie,"áo xanh đen, quần đùi trắng (giữa phòng)",Trùng nội dung với Fall_0049.mp4,Quang,done
+Fall_0031.mp4,Fall,train,10.1,2,6.0,6.6,8.2,lie,"áo xanh đen, quần đùi trắng (giữa phòng)",Trùng nội dung với Fall_0050.mp4,Quang,done
+Fall_0032.mp4,Fall,train,7.73,3,2.0,2.8,4.6,kneel,"áo xanh đen, quần đùi trắng (giữa phòng)",Trùng nội dung với Fall_0051.mp4; Đứng dậy từ mép giường rồi chúi ngã gục xuống sàn,Quang,done
+Fall_0033.mp4,Fall,train,9.43,3,4.8,5.2,7.2,lie,"áo xanh đen, quần đùi trắng (giữa phòng)",Trùng nội dung với Fall_0052.mp4; Ngồi bệt xuống rồi ngả nằm,Quang,done
+Fall_0034.mp4,Fall,train,10.23,2,4.6,5.0,6.8,lie,"áo xanh đen, quần đùi trắng (giữa phòng)",Ngồi bệt xuống rồi ngả nằm,Quang,done
+Fall_0035.mp4,noFall,train,7.13,2,,,,,,Không thấy cú ngã: người ngồi ghế rồi đứng dậy (~4.6s) và đứng yên tới hết video,Quang,done
+Fall_0036.mp4,Fall,train,9.93,3,5.0,5.6,7.4,kneel,"áo xanh đen, quần đùi trắng (giữa phòng)",Trùng nội dung với Fall_0053.mp4,Quang,done
+Fall_0037.mp4,Fall,train,8.13,1,3.2,3.6,5.6,kneel,,Trùng nội dung với Fall_0054.mp4,Quang,done
+Fall_0038.mp4,Fall,train,8.57,2,5.0,5.4,7.6,lie,"áo xanh đen, quần đùi trắng",Trùng nội dung với Fall_0055.mp4; Ngồi bệt rồi ngả nằm; ngồi dậy ~7.6s nhưng vẫn ngồi trên sàn tới hết video,Quang,done
+Fall_0039.mp4,Fall,train,9.27,1,3.8,4.6,7.0,lie,,Trùng nội dung với Fall_0040.mp4; Trượt từ mép giường xuống sàn,Quang,done
+Fall_0040.mp4,Fall,train,9.27,1,3.8,4.6,7.0,lie,,Trùng nội dung với Fall_0039.mp4; Trượt từ mép giường xuống sàn,Quang,done
+Fall_0041.mp4,Fall,test,9.27,2,3.8,4.4,7.6,lie,"áo đen, quần đùi đen, đeo kính (người tập bên phải)",,Quang,done
+Fall_0042.mp4,Fall,train,9.73,2,4.2,4.8,8.4,lie,"áo đen, quần đùi đen, đeo kính (người tập bên phải)",,Quang,done
+Fall_0043.mp4,Fall,train,9.37,2,4.4,5.0,,lie,"áo đen, quần đùi đen (người ôm đầu)","Ôm đầu choáng 1.4–4.2s rồi ngã, nằm tới hết video",Quang,done
+Fall_0044.mp4,Fall,train,10.0,2,5.0,5.6,9.0,lie,"áo đen, quần đùi đen, đeo kính (người bên phải)",,Quang,done
+Fall_0045.mp4,Fall,train,9.5,1,5.4,6.2,8.8,lie,,"Có 2 lần ngã: lần 1 đang ngã ngay đầu video (chạm sàn ~1.0s, đứng dậy ~4.6s); mốc ghi theo lần 2",Quang,done
+Fall_0046.mp4,Fall,train,9.6,1,3.8,4.4,8.0,lie,,,Quang,done
+Fall_0047.mp4,Fall,train,9.23,1,2.0,2.8,6.0,lie,,Trùng nội dung với Fall_0028.mp4,Quang,done
+Fall_0048.mp4,Fall,train,08.07,2,2.6,3.0,6.4,sit,"áo xanh đen, quần đùi trắng (giữa phòng)",Trùng nội dung với Fall_0029.mp4; Ngồi bệt rồi ngả lưng xuống sàn,Quang,done
+Fall_0049.mp4,Fall,train,11.43,2,6.2,6.8,9.2,lie,"áo xanh đen, quần đùi trắng (giữa phòng)",Trùng nội dung với Fall_0030.mp4,Quang,done
+Fall_0050.mp4,Fall,train,10.1,2,6.0,6.6,8.2,lie,"áo xanh đen, quần đùi trắng (giữa phòng)",Trùng nội dung với Fall_0031.mp4,Quang,done
+Fall_0051.mp4,Fall,train,7.73,2,2.0,2.8,4.6,kneel,"áo xanh đen, quần đùi trắng (giữa phòng)",Trùng nội dung với Fall_0032.mp4; Đứng dậy từ mép giường rồi chúi ngã gục xuống sàn,Quang,done
+Fall_0052.mp4,Fall,train,9.43,2,4.8,5.2,7.2,lie,"áo xanh đen, quần đùi trắng (giữa phòng)",Trùng nội dung với Fall_0033.mp4; Ngồi bệt xuống rồi ngả nằm,Quang,done
+Fall_0053.mp4,Fall,train,9.93,2,5.0,5.6,7.4,kneel,"áo xanh đen, quần đùi trắng (giữa phòng)",Trùng nội dung với Fall_0036.mp4,Quang,done
+Fall_0054.mp4,Fall,train,8.13,1,3.2,3.6,5.6,kneel,,Trùng nội dung với Fall_0037.mp4,Quang,done
+Fall_0055.mp4,Fall,train,8.57,2,5.0,5.4,7.6,lie,"áo xanh đen, quần đùi trắng",Trùng nội dung với Fall_0038.mp4; Ngồi bệt rồi ngả nằm; ngồi dậy ~7.6s nhưng vẫn ngồi trên sàn tới hết video,Quang,done
+Fall_0056.mp4,Fall,train,6.93,2,3.0,3.6,5.4,lie,"áo xanh đen, quần jean (người ngã phía trước)",,Quang,done
+Fall_0057.mp4,Fall,val,06.03,2,1.6,2.2,4.0,lie,"áo xanh đen, quần jean (người ngã phía trước)",,Quang,done
+Fall_0058.mp4,Fall,val,5.23,1,1.4,2.1,3.8,kneel,,"Ngã gục vào bàn học, bàn che phần dưới nên không rõ gối/mông chạm sàn lúc nào",Quang,done
+Fall_0059.mp4,Fall,train,06.03,1,0.8,1.4,3.4,kneel,,,Quang,done
+Fall_0060.mp4,Fall,train,6.73,1,3.4,3.8,5.4,kneel,,"Khuỵu một gối giữa lối đi, hai tay vịn bàn; chỉ gối chạm sàn",Quang,done
+Fall_0061.mp4,Fall,train,6.23,1,2.0,2.4,3.8,kneel,,"Khuỵu gối giữa lối đi, hai tay vịn bàn; chỉ gối chạm sàn",Quang,done
+Fall_0062.mp4,Fall,train,6.3,3,4.2,4.8,,lie,"áo đỏ đen, quần xám",,Quang,done
+Fall_0063.mp4,Fall,train,7.13,2,3.8,4.4,6.0,lie,"áo đỏ đen, quần xám",,Quang,done
+Fall_0064.mp4,Fall,train,6.27,2,3.4,3.8,5.4,lie,"áo đỏ đen, quần xám",,Quang,done
+Fall_0065.mp4,Fall,train,10.2,2,6.8,7.8,9.8,lie,cả hai: áo đỏ đen quần xám và áo đen quần đen,"Hai người va nhau rồi cùng ngã; mốc theo người áo đỏ, người áo đen chạm sàn ~7.6s và nằm tới hết video",Quang,done
+Fall_0066.mp4,Fall,train,6.9,1,4.4,5.0,6.6,lie,,,Quang,done
+Fall_0067.mp4,Fall,train,7.87,1,4.6,5.0,7.2,kneel,,"Ngã chống tay, gục đầu xuống sàn",Quang,done
+Fall_0068.mp4,Fall,train,6.2,3,4.8,5.4,,lie,"áo đỏ đen, quần xám","3 người cùng lúc ~3.6–4.2s (người ngã, người phụ nữ áo xanh đi ngang, vai người quay phim)",Quang,done
+Fall_0069.mp4,Fall,train,6.8,1,4.8,5.4,,lie,,,Quang,done
+Fall_0070.mp4,Fall,val,7.7,1,2.8,3.6,7.2,lie,,,Quang,done
+Fall_0071.mp4,Fall,train,7.23,2,5.0,5.6,,kneel,"áo đỏ đen, quần xám (người đứng)",,Quang,done
+Fall_0072.mp4,Fall,train,8.5,2,4.2,4.8,7.4,kneel,"áo đỏ đen, quần xám (người đứng)",,Quang,done
+Fall_0073.mp4,Fall,train,5.7,2,0.8,1.2,3.6,kneel,"áo đen, quần đen (người ngồi ghế)",Ngã từ ghế xuống,Quang,done
+Fall_0074.mp4,Fall,train,6.63,2,2.4,3.0,5.2,lie,"áo đen, quần đen (người ngồi ghế)",Ngã từ ghế xuống,Quang,done
+Fall_0075.mp4,Fall,train,6.43,1,2.0,2.4,4.0,lie,,,Quang,done
+Fall_0076.mp4,Fall,train,6.4,1,2.4,3.0,4.2,kneel,,,Quang,done
+Fall_0077.mp4,Fall,train,8.23,2,4.4,4.8,6.6,lie,"áo đỏ đen, quần xám",,Quang,done
+Fall_0078.mp4,Fall,val,9.0,2,5.8,6.4,8.2,lie,"áo đỏ đen, quần xám",,Quang,done
+Fall_0079.mp4,Fall,train,9.43,2,5.6,6.6,8.4,lie,"áo đỏ đen, quần xám",,Quang,done
+Fall_0080.mp4,Fall,test,8.67,2,5.0,5.6,7.8,sit,"áo đỏ đen, quần xám",Ngã ngồi rồi nghiêng người chống tay,Quang,done
+Fall_0081.mp4,Fall,train,12.9,2,9.2,10.0,12.4,kneel,"áo đỏ đen, quần xám","Ngã chậm, khuỵu dần xuống rồi gục đầu",Quang,done
+Fall_0082.mp4,Fall,train,6.13,2,1.8,2.4,4.0,lie,"áo đỏ đen, quần xám",,Quang,done
+Fall_0083.mp4,Fall,test,5.23,2,3.6,4.0,,lie,"áo đen tay đỏ, quần xám",,Quang,done
+Fall_0084.mp4,Fall,val,8.47,1,5.8,6.4,,kneel,,Người ngã đứng sát camera ở đầu video; ngã gục chống tay tới hết video,Quang,done
+Fall_0085.mp4,Fall,train,8.37,1,4.6,5.0,6.6,lie,,,Quang,done
+Fall_0086.mp4,Fall,train,7.37,1,3.4,4.2,6.0,lie,,,Quang,done
+Fall_0087.mp4,Fall,train,8.87,2,5.4,6.2,7.4,lie,"áo đen tay đỏ, quần xám",,Quang,done
+Fall_0088.mp4,Fall,train,6.6,2,1.8,2.8,4.2,lie,"áo xanh đen, quần jean (người đứng, không ngồi ghế)","Ngã chúi sau dãy bàn, bàn che phần dưới nên không thấy rõ lúc chạm sàn",Quang,done
+Fall_0089.mp4,Fall,train,7.33,2,3.8,4.6,6.4,lie,"áo xanh đen, quần jean (người ngã phía trước)",,Quang,done
+Fall_0090.mp4,Fall,test,6.33,2,1.6,2.4,3.6,lie,"áo xanh đen, quần jean (người ngã phía trước)",,Quang,done
+Fall_0091.mp4,Fall,train,6.67,2,2.6,3.6,5.2,kneel,"áo xanh đen, quần jean (người ngã phía trước)","Khuỵu gối, gục vào dãy bàn",Quang,done
+Fall_0092.mp4,Fall,train,5.7,2,1.6,2.2,4.0,lie,"áo xanh đen, quần jean (người ngồi ghế)",Ngã từ ghế xuống,Quang,done
+Fall_0093.mp4,Fall,val,10.9,2,7.4,8.0,9.4,kneel,"áo xanh đen, quần jean (người ngồi ghế lúc đầu)",,Quang,done
+Fall_0094.mp4,Fall,test,8.23,1,3.4,4.0,6.4,lie,,,Quang,done
+Fall_0095.mp4,Fall,val,11.67,1,5.2,5.8,8.6,lie,,Khuỵu xuống ~5.6s rồi ngả nằm ~6.4s,Quang,done
+Fall_0096.mp4,Fall,train,9.8,1,4.8,5.4,6.6,lie,"áo ba lỗ xanh đen, quần đùi đen","Ngồi ở mép giường, đứng dậy rồi ngã",Quang,done
+Fall_0097.mp4,Fall,train,10.73,1,3.2,4.0,10.0,lie,"áo ba lỗ xanh đen, quần đùi đen",Ngã từ ghế đẩu xuống,Quang,done
+Fall_0098.mp4,Fall,train,09.03,1,2.0,2.8,6.0,lie,,Ngã từ ghế đẩu xuống,Quang,done
+Fall_0099.mp4,Fall,train,11.07,1,5.8,6.4,,lie,,"Choáng, vịn tường rồi khuỵu xuống ngồi bệt, sau đó nằm sấp tới hết video",Quang,done
+Fall_0100.mp4,Fall,val,10.03,1,4.2,4.8,7.4,lie,,,Quang,done
+Fall_0101.mp4,Fall,train,10.23,1,4.6,5.2,,lie,"áo ba lỗ xanh đen, quần đùi đen",,Quang,done
+Fall_0102.mp4,Fall,train,12.7,1,5.4,6.0,9.6,lie,,,Quang,done
+Fall_0103.mp4,Fall,train,10.47,1,4.8,5.4,,lie,,"Ngã từ ghế xoay xuống, nằm gần camera tới hết video; camera bị xê dịch",Quang,done
+Fall_0104.mp4,Fall,train,10.03,1,2.2,2.8,6.6,lie,,Ngã từ ghế xoay xuống,Quang,done
+Fall_0105.mp4,Fall,test,11.47,1,4.8,5.4,,lie,,,Quang,done
+Fall_0106.mp4,Fall,train,10.7,1,2.6,3.4,6.6,lie,,,Quang,done
+Fall_0107.mp4,Fall,val,10.17,1,5.2,5.8,,lie,,"Cúi người lảo đảo từ đầu video rồi khuỵu xuống, nằm tới hết video",Quang,done
+Fall_0108.mp4,Fall,train,11.53,1,4.6,5.2,9.0,lie,,Choáng ôm đầu rồi ngã,Quang,done
+Fall_0109.mp4,Fall,train,08.03,1,2.4,3.6,,lie,,Lăn từ giường rơi xuống sàn (ngã từ giường),Quang,done
+Fall_0110.mp4,Fall,train,8.1,1,2.4,3.6,5.6,lie,,Lăn từ giường rơi xuống sàn (ngã từ giường),Quang,done
+Fall_0111.mp4,Fall,train,7.93,1,3.2,3.6,6.6,lie,,"Ngã sát mép dưới khung hình, phần lớn thân bị khuất khi nằm",Quang,done
+Fall_0112.mp4,Fall,val,8.43,1,3.2,3.8,6.8,lie,,"Ngã ở góc trái, thân bị giường che một phần",Quang,done
+Fall_0113.mp4,Fall,train,8.83,1,3.0,3.6,6.8,kneel,,"Ngã ở góc trái, thân bị giường che một phần",Quang,done
+Fall_0114.mp4,Fall,train,9.6,1,4.8,5.6,8.4,kneel,,"Đầu video người quỳ trên giường; ngã ở góc trái, bị giường che một phần",Quang,done
+Fall_0115.mp4,Fall,train,6.87,1,1.8,2.2,,lie,,"Ngồi bệt sàn từ đầu video rồi ngả ra nằm; phần lớn thân bị giường che, chỉ thấy chân",Quang,done
+Fall_0116.mp4,Fall,train,7.9,1,1.2,2.0,4.8,lie,,Ngồi bệt sàn từ đầu video rồi ngả ra nằm; thân bị giường che một phần,Quang,done
+Fall_0117.mp4,Fall,test,11.37,1,5.4,6.2,9.4,lie,,"Đầu video người bò từ giường xuống và đứng dậy (0–3s); cú ngã sát mép trái, thân bị giường che một phần",Quang,done
+Fall_0118.mp4,Fall,val,8.8,1,3.2,4.0,,lie,,"Ngồi bệt rồi ngả nằm, thân bị giường che một phần",Quang,done
+Fall_0119.mp4,Fall,train,9.53,1,4.8,5.2,,sit,,Ngồi thụp xuống 2 lần trước đó (~2.6s và ~3.8s) rồi đứng lại; lần ngã ngồi bệt tựa giường tới hết video,Quang,done
+Fall_0120.mp4,Fall,train,7.0,1,3.6,4.2,,lie,,"Ngã sấp lên giường (không chạm sàn), nằm tới hết video",Quang,done
+noFall_0001.mp4,noFall,train,9.83,1,,,,,,,Quang,
+noFall_0002.mp4,noFall,train,11.43,1,,,,,,ngồi xổm 5–9s,Quang,
+noFall_0003.mp4,noFall,train,9.97,1,,,,,,,Quang,
+noFall_0004.mp4,noFall,val,13.33,1,,,,,,,Quang,
+noFall_0005.mp4,noFall,train,11.53,1,,,,,,,Quang,
+noFall_0006.mp4,noFall,val,12.93,1,,,,,,ngồi xổm 6–8s,Quang,
+noFall_0007.mp4,noFall,train,13.83,1,,,,,,,Quang,
+noFall_0008.mp4,noFall,test,6.97,2,,,,,,,Quang,
+noFall_0009.mp4,noFall,train,6.67,2,,,,,,"Chúi người xuống, bàn học che phần dưới nên không thấy có chạm sàn hay không; chuyển từ Fall sang noFall",Quang,?
+noFall_0010.mp4,noFall,val,6.43,1,,,,,,"Chỉ cúi gập người ôm gối rồi đứng thẳng lại (~5.8s), không thấy chạm sàn; chuyển từ Fall sang noFall",Quang,?
+noFall_0011.mp4,noFall,test,15.24,1,,,,,,ngồi xổm 5–6s; chống tay nằm sấp sàn ~11–12s; cuối video quay mặt người quay,Quang,?
+noFall_0013.mp4,noFall,val,7.57,1,,,,,,,Quang,
+noFall_0014.mp4,noFall,val,7.43,1,,,,,,ngồi bệt sàn suốt video,Quang,
+noFall_0015.mp4,noFall,train,7.73,1,,,,,,,Quang,
+noFall_0016.mp4,noFall,train,7.63,1,,,,,,,Quang,
+noFall_0017.mp4,noFall,train,5.27,1,,,,,,ngồi xổm ~3s,Quang,
+noFall_0018.mp4,noFall,test,4.23,1,,,,,,,Quang,
+noFall_0019.mp4,noFall,train,4.6,1,,,,,,ngồi xổm 2–3s,Quang,
+noFall_0020.mp4,noFall,train,5.17,1,,,,,,ngồi xổm ~3s,Quang,
+noFall_0021.mp4,noFall,val,4.57,2,,,,,,ngồi xổm 2–3s,Quang,
+noFall_0022.mp4,noFall,train,5.2,2,,,,,,ngồi xổm 1–3s,Quang,
+noFall_0023.mp4,noFall,train,4.53,2,,,,,,ngồi xổm ~2s,Quang,
+noFall_0024.mp4,noFall,train,4.4,1,,,,,,,Quang,
+noFall_0025.mp4,noFall,train,5.67,1,,,,,,,Quang,
+noFall_0026.mp4,noFall,train,4.87,1,,,,,,,Quang,
+noFall_0027.mp4,noFall,train,5.57,4,,,,,,,Quang,
+noFall_0028.mp4,noFall,train,4.63,4,,,,,,,Quang,
+noFall_0029.mp4,noFall,train,5.5,1,,,,,,ngồi xổm ~2s,Quang,
+noFall_0030.mp4,noFall,train,6.73,1,,,,,,,Quang,
+noFall_0031.mp4,noFall,train,5.6,2,,,,,,,Quang,
+noFall_0032.mp4,noFall,train,5.37,3,,,,,,,Quang,
+noFall_0033.mp4,noFall,test,5.8,3,,,,,,ngồi xổm chống tay sàn 3–4s,Quang,
+noFall_0034.mp4,noFall,train,6.23,1,,,,,,ngồi xổm 4–5s,Quang,
+noFall_0035.mp4,noFall,test,0.6,1,,,,,,Video chỉ dài 0.6s,Quang,?
+noFall_0036.mp4,noFall,train,5.5,1,,,,,,"cúi thấp chống tay gần sàn ~2s, dễ nhầm vấp",Quang,?
+noFall_0037.mp4,noFall,test,5.47,1,,,,,,ngồi xổm 2–3s,Quang,
+noFall_0038.mp4,noFall,train,5.87,1,,,,,,ngồi xổm 4–5s,Quang,
+noFall_0039.mp4,noFall,train,6.5,2,,,,,,,Quang,
+noFall_0040.mp4,noFall,train,7.77,2,,,,,,,Quang,
+noFall_0041.mp4,noFall,train,9.17,7,,,,,,,Quang,
+noFall_0042.mp4,noFall,train,6.23,7,,,,,,,Quang,
+noFall_0043.mp4,noFall,val,4.5,4,,,,,,"lảo đảo/cúi chúi người ở cuối video ~4s, dễ nhầm vấp",Quang,?
+noFall_0044.mp4,noFall,test,6.97,2,,,,,,,Quang,
+noFall_0045.mp4,noFall,test,6.17,3,,,,,,ngồi xổm 4–5s,Quang,
+noFall_0046.mp4,noFall,train,6.4,3,,,,,,,Quang,
+noFall_0047.mp4,noFall,test,5.77,1,,,,,,ngồi xổm ~2s,Quang,
+noFall_0048.mp4,noFall,train,6.37,1,,,,,,,Quang,
+noFall_0049.mp4,noFall,val,5.57,3,,,,,,,Quang,
+noFall_0050.mp4,noFall,train,6.53,2,,,,,,,Quang,
+noFall_0051.mp4,noFall,train,6.1,1,,,,,,,Quang,
+noFall_0052.mp4,noFall,train,6.8,1,,,,,,,Quang,
+noFall_0053.mp4,noFall,train,7.4,2,,,,,,,Quang,
+noFall_0054.mp4,noFall,train,7.53,2,,,,,,Trùng nội dung với noFall_0055.mp4,Quang,?
+noFall_0055.mp4,noFall,train,7.53,2,,,,,,Trùng nội dung với noFall_0054.mp4,Quang,?
+noFall_0056.mp4,noFall,test,5.73,2,,,,,,,Quang,
+noFall_0057.mp4,noFall,val,9.0,1,,,,,,,Quang,
+noFall_0058.mp4,noFall,val,6.97,1,,,,,,"quỳ gối chống tay xuống sàn 3–4s, dễ nhầm ngã",Quang,?
+noFall_0059.mp4,noFall,train,6.77,1,,,,,,ngồi xổm 3–4s,Quang,
+noFall_0060.mp4,noFall,train,06.03,1,,,,,,khuỵu thấp một gối gần sàn 2–3s,Quang,
+noFall_0061.mp4,noFall,train,9.83,3,,,,,,,Quang,
+noFall_0062.mp4,noFall,train,1.77,1,,,,,,"Video chỉ dài 1.8s, chỉ đứng",Quang,
+noFall_0063.mp4,noFall,train,1.27,1,,,,,,"Video chỉ dài 1.3s, chỉ đứng",Quang,
+noFall_0064.mp4,noFall,test,6.43,1,,,,,,,Quang,
+noFall_0065.mp4,noFall,train,6.43,1,,,,,,ngồi xổm 3–4s,Quang,
+noFall_0066.mp4,noFall,train,6.43,1,,,,,,ngồi xổm 3–4s,Quang,
+noFall_0067.mp4,noFall,train,5.6,1,,,,,,,Quang,
+noFall_0068.mp4,noFall,train,5.5,2,,,,,,,Quang,
+noFall_0069.mp4,noFall,val,5.63,2,,,,,,,Quang,
+noFall_0070.mp4,noFall,train,7.17,2,,,,,,quỳ một gối 5–6s,Quang,
+noFall_0071.mp4,noFall,train,6.3,1,,,,,,,Quang,
+noFall_0072.mp4,noFall,train,6.0,1,,,,,,ngồi xổm ~3s,Quang,
+noFall_0073.mp4,noFall,train,6.5,2,,,,,,ngồi xổm ~4s,Quang,
+noFall_0074.mp4,noFall,train,6.47,2,,,,,,"chống tay xuống sàn ~4s, dễ nhầm ngã",Quang,?
+noFall_0075.mp4,noFall,train,5.43,1,,,,,,,Quang,
+noFall_0076.mp4,noFall,train,8.3,1,,,,,,ngồi xổm chống tay sàn 5–6s,Quang,
+noFall_0077.mp4,noFall,train,08.03,1,,,,,,,Quang,
+noFall_0078.mp4,noFall,test,7.77,1,,,,,,ngồi xổm ~5–6s (ở xa camera),Quang,
+noFall_0079.mp4,noFall,val,6.63,2,,,,,,ngồi xổm ~4s,Quang,
