@@ -1,0 +1,2 @@
+experiment,device,n_repeats,mean_ms,p50_ms,p95_ms,std_ms,includes,excludes
+E1_frozen,cuda,30,35.37643643333013,33.574525000005906,40.44482650002692,3.2212929933811627,"NPY read, preprocessing, transfer, CNN+LSTM, sigmoid","camera capture/decode, frame accumulation, alarm delivery"

@@ -10,8 +10,8 @@
 
 # Ngoại lệ: trọng số cuối cùng của 2 mô hình (đều < 100 MB) để người xem tải về dùng ngay
 !m1_yolo11/output/runs/yolo11s_fall/weights/best.pt
-!m2_cnn_lstm/output/*/no_pca/E1_frozen/best_checkpoint.pth
-!m2_cnn_lstm/output/*/no_pca/E2_finetune/best_checkpoint.pth
+!m2_cnn_lstm/output/no_pca/E1_frozen/best_checkpoint.pth
+!m2_cnn_lstm/output/no_pca/E2_finetune/best_checkpoint.pth
 
 # Python / Jupyter
 __pycache__/

@@ -13,6 +13,7 @@
 - Temporal start shift from original video is not possible from fixed-length 16-frame NPY.
 - Validation/Test: no augmentation.
 - Each experiment has its own validation threshold, metrics, plots, test CM, demo.
+- All charts are saved to figures/m2/{eda,E1_frozen,E2_finetune,comparison} under OUTPUT_DIR.
 - Test was evaluated for BOTH models after locking both on validation.
 - No automatic winner selection.
 
@@ -31,8 +32,8 @@
 ## Mean inference latency (milliseconds, one 16-frame NPY clip)
 | experiment   |   mean_ms |   p50_ms |   p95_ms |
 |:-------------|----------:|---------:|---------:|
-| E1_frozen    |     34.29 |    33.19 |    38.94 |
-| E2_finetune  |     34.03 |    33.06 |    38.63 |
+| E1_frozen    |     35.38 |    33.57 |    40.44 |
+| E2_finetune  |     33.49 |    32.46 |    38.66 |
 
 ## Interpretation guide
 - Prefer high Fall recall, but consider No Fall specificity and false alarms.

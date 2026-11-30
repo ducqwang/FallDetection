@@ -1,0 +1,167 @@
+{
+  "backbone": "mobilenetv4_conv_small.e1200_r224_in1k",
+  "experiments": {
+    "E1_frozen": [
+      {
+        "path": "E1_frozen/best_checkpoint.pth",
+        "size_bytes": 13069945
+      },
+      {
+        "path": "E1_frozen/demo_FN.mp4",
+        "size_bytes": 80604
+      },
+      {
+        "path": "E1_frozen/demo_FP.mp4",
+        "size_bytes": 65026
+      },
+      {
+        "path": "E1_frozen/demo_TN.mp4",
+        "size_bytes": 92684
+      },
+      {
+        "path": "E1_frozen/demo_TP.mp4",
+        "size_bytes": 100829
+      },
+      {
+        "path": "E1_frozen/inference_benchmark.csv",
+        "size_bytes": 282
+      },
+      {
+        "path": "E1_frozen/test_classification_report.txt",
+        "size_bytes": 326
+      },
+      {
+        "path": "E1_frozen/test_metrics.csv",
+        "size_bytes": 258
+      },
+      {
+        "path": "E1_frozen/test_predictions.csv",
+        "size_bytes": 26559
+      },
+      {
+        "path": "E1_frozen/training_history.csv",
+        "size_bytes": 3647
+      },
+      {
+        "path": "E1_frozen/val_metrics.csv",
+        "size_bytes": 255
+      },
+      {
+        "path": "E1_frozen/val_predictions.csv",
+        "size_bytes": 4736
+      },
+      {
+        "path": "E1_frozen/val_threshold_grid.csv",
+        "size_bytes": 1035
+      }
+    ],
+    "E2_finetune": [
+      {
+        "path": "E2_finetune/best_checkpoint.pth",
+        "size_bytes": 13069945
+      },
+      {
+        "path": "E2_finetune/demo_FN.mp4",
+        "size_bytes": 80913
+      },
+      {
+        "path": "E2_finetune/demo_FP.mp4",
+        "size_bytes": 65181
+      },
+      {
+        "path": "E2_finetune/demo_TN.mp4",
+        "size_bytes": 91392
+      },
+      {
+        "path": "E2_finetune/demo_TP.mp4",
+        "size_bytes": 89071
+      },
+      {
+        "path": "E2_finetune/inference_benchmark.csv",
+        "size_bytes": 283
+      },
+      {
+        "path": "E2_finetune/test_classification_report.txt",
+        "size_bytes": 326
+      },
+      {
+        "path": "E2_finetune/test_metrics.csv",
+        "size_bytes": 260
+      },
+      {
+        "path": "E2_finetune/test_predictions.csv",
+        "size_bytes": 26539
+      },
+      {
+        "path": "E2_finetune/training_history.csv",
+        "size_bytes": 3722
+      },
+      {
+        "path": "E2_finetune/val_metrics.csv",
+        "size_bytes": 257
+      },
+      {
+        "path": "E2_finetune/val_predictions.csv",
+        "size_bytes": 4734
+      },
+      {
+        "path": "E2_finetune/val_threshold_grid.csv",
+        "size_bytes": 1065
+      }
+    ]
+  },
+  "comparison_files": [
+    "05_LOCKED_BOTH_EXPERIMENTS.json",
+    "01_eda_clip_distribution.csv",
+    "compare_test_deltas.csv",
+    "test_results_both.csv",
+    "01_train_augmentation_manifest.csv",
+    "test_errors_for_manual_review.csv",
+    "inference_benchmarks_both.csv",
+    "01_resolved_index.csv",
+    "demo_sources_both.csv",
+    "summary.md",
+    "01_sampler_class_probability.csv",
+    "validation_results_both.csv",
+    "01_eda_video_labels.csv",
+    "01_eda_falltype_distribution.csv",
+    "00_config.json",
+    "test_recall_by_fall_type_nhom05.csv",
+    "test_metrics_by_source.csv"
+  ],
+  "figures_m2": [
+    "figures/m2/E1_frozen/inference_benchmark.png",
+    "figures/m2/E1_frozen/test_confusion_matrix.png",
+    "figures/m2/E1_frozen/test_examples_FN.png",
+    "figures/m2/E1_frozen/test_examples_FP.png",
+    "figures/m2/E1_frozen/test_examples_TN.png",
+    "figures/m2/E1_frozen/test_examples_TP.png",
+    "figures/m2/E1_frozen/test_probabilities.png",
+    "figures/m2/E1_frozen/test_roc_pr.png",
+    "figures/m2/E1_frozen/training_curves.png",
+    "figures/m2/E1_frozen/val_confusion_matrix.png",
+    "figures/m2/E1_frozen/val_probabilities.png",
+    "figures/m2/E1_frozen/val_threshold_analysis.png",
+    "figures/m2/E2_finetune/inference_benchmark.png",
+    "figures/m2/E2_finetune/test_confusion_matrix.png",
+    "figures/m2/E2_finetune/test_examples_FN.png",
+    "figures/m2/E2_finetune/test_examples_FP.png",
+    "figures/m2/E2_finetune/test_examples_TN.png",
+    "figures/m2/E2_finetune/test_examples_TP.png",
+    "figures/m2/E2_finetune/test_probabilities.png",
+    "figures/m2/E2_finetune/test_roc_pr.png",
+    "figures/m2/E2_finetune/training_curves.png",
+    "figures/m2/E2_finetune/val_confusion_matrix.png",
+    "figures/m2/E2_finetune/val_probabilities.png",
+    "figures/m2/E2_finetune/val_threshold_analysis.png",
+    "figures/m2/comparison/compare_latency.png",
+    "figures/m2/comparison/compare_test_by_source.png",
+    "figures/m2/comparison/compare_test_confusion_matrices.png",
+    "figures/m2/comparison/compare_test_falltype_recall.png",
+    "figures/m2/comparison/compare_test_metrics.png",
+    "figures/m2/comparison/compare_validation_metrics.png",
+    "figures/m2/eda/01_augmentation_preview.png",
+    "figures/m2/eda/01_dataset_distribution.png",
+    "figures/m2/eda/01_eda_class_balance.png"
+  ]
+}

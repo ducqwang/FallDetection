@@ -1,0 +1,7 @@
+experiment,fall_type,n_fall,TP,FN,recall_fall
+E1_frozen,kneel,2,2,0,1.0
+E1_frozen,lie,12,10,2,0.8333333333333334
+E1_frozen,sit,1,1,0,1.0
+E2_finetune,kneel,2,2,0,1.0
+E2_finetune,lie,12,11,1,0.9166666666666666
+E2_finetune,sit,1,1,0,1.0

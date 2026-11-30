@@ -39,10 +39,11 @@ FallDetection/
 ├── m2_cnn_lstm/              # Mô hình 2
 │   ├── README.md
 │   ├── cnn_lstm.ipynb
-│   └── output/fall_midterm_mobilenetv4_lstm_eda_aware_v3/no_pca/
-│       ├── E1_frozen/        # checkpoint, metrics, confusion matrix, demo mp4
+│   └── output/no_pca/
+│       ├── E1_frozen/        # checkpoint, metrics, dự đoán, demo mp4
 │       ├── E2_finetune/
-│       └── *.csv, *.png, summary.md      # so sánh E1 vs E2
+│       ├── figures/m2/       # biểu đồ: eda/, E1_frozen/, E2_finetune/, comparison/
+│       └── *.csv, summary.md # so sánh E1 vs E2, kết quả theo nguồn / kiểu ngã
 └── docs/
     ├── report/               # báo cáo (LaTeX)
     └── slide/                # slide thuyết trình
@@ -77,8 +78,8 @@ Không cần `pip install -r requirements.txt` trên Kaggle (sẽ ghi đè torch
 | Mô hình | File |
 |---|---|
 | M1 YOLO11s | [`m1_yolo11/output/runs/yolo11s_fall/weights/best.pt`](m1_yolo11/output/runs/yolo11s_fall/weights/best.pt) |
-| M2 E1 (frozen) | [`m2_cnn_lstm/output/.../E1_frozen/best_checkpoint.pth`](m2_cnn_lstm/output/fall_midterm_mobilenetv4_lstm_eda_aware_v3/no_pca/E1_frozen/best_checkpoint.pth) |
-| M2 E2 (fine-tune) | [`m2_cnn_lstm/output/.../E2_finetune/best_checkpoint.pth`](m2_cnn_lstm/output/fall_midterm_mobilenetv4_lstm_eda_aware_v3/no_pca/E2_finetune/best_checkpoint.pth) |
+| M2 E1 (frozen) | [`m2_cnn_lstm/output/.../E1_frozen/best_checkpoint.pth`](m2_cnn_lstm/output/no_pca/E1_frozen/best_checkpoint.pth) |
+| M2 E2 (fine-tune) | [`m2_cnn_lstm/output/.../E2_finetune/best_checkpoint.pth`](m2_cnn_lstm/output/no_pca/E2_finetune/best_checkpoint.pth) |
 
 > Không đưa lên git (xem `.gitignore`): `last.pt`, video demo `*.mp4`, file `*.zip`.
 > Các file này vẫn nằm trong thư mục nộp bài và trong output của từng notebook trên Kaggle.
